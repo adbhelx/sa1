@@ -90,7 +90,7 @@ export const rooms = [
     subtitle: 'تجربة VIP',
     description: 'تجربة ملكية بطيرمانة خاصة وخدمة مرافقة على مدار الساعة.',
     image: 'https://images.unsplash.com/photo-1720540244592-b4124532b318',
-    amenities: ['طيرمانة خاصة', 'خدمة VIP', 'جاكوزي', 'إطلالة بحرية']
+    amenities: ['طيرمانة خاصة', 'خدمة VIP', 'جاكوزي', 'مساحات واسعة']
   },
   {
     id: 4,
