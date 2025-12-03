@@ -206,9 +206,30 @@ export const aboutInfo = {
   image: 'https://images.unsplash.com/photo-1702814160779-4a88cfb330c7'
 };
 
+export const videos = [
+  {
+    id: 1,
+    title: 'جولة في فندق برج السفينة',
+    youtubeId: '', // ضع رابط الفيديو من يوتيوب هنا
+    thumbnail: 'https://images.unsplash.com/photo-1723465308831-29da05e011f3',
+    description: 'شاهد جولة شاملة في الفندق وجميع مرافقه'
+  },
+  {
+    id: 2,
+    title: 'الأجنحة الملكية',
+    youtubeId: '', // ضع رابط الفيديو من يوتيوب هنا
+    thumbnail: 'https://images.unsplash.com/photo-1720540244592-b4124532b318',
+    description: 'تعرف على الأجنحة الملكية الفاخرة'
+  }
+];
+
 export const contactInfo = {
   address: 'أمام فرزة باصات السفر إلى الخارج، جولة السفينة – حي السنافر – أمام المطعم الطويل – عدن',
   phone: '781499911',
-  email: 'info@bsafina.com',
-  workingHours: '24/7'
+  email: 'onehelx@gmail.com',
+  workingHours: '24/7',
+  location: {
+    lat: 12.7855,
+    lng: 45.0187
+  }
 };
