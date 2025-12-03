@@ -45,9 +45,11 @@ const Navbar = () => {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <div className="flex items-center space-x-3 space-x-reverse">
-            <div className="w-12 h-12 bg-gradient-to-br from-amber-400 to-amber-600 rounded-lg flex items-center justify-center shadow-lg">
-              <span className="text-2xl font-bold text-white">ب</span>
-            </div>
+            <img 
+              src="/logo.png" 
+              alt="برج السفينة" 
+              className="w-14 h-14 object-contain"
+            />
             <div className="text-right">
               <h1 className="text-xl font-bold text-white">برج السفينة</h1>
               <p className="text-xs text-amber-400">السياحي</p>
