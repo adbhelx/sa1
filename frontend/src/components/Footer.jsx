@@ -35,9 +35,11 @@ const Footer = () => {
           {/* About Section */}
           <div className="space-y-6">
             <div className="flex items-center space-x-3 space-x-reverse">
-              <div className="w-12 h-12 bg-gradient-to-br from-amber-400 to-amber-600 rounded-lg flex items-center justify-center shadow-lg">
-                <span className="text-2xl font-bold text-white">ب</span>
-              </div>
+              <img 
+                src="/logo.png" 
+                alt="برج السفينة" 
+                className="w-14 h-14 object-contain"
+              />
               <div>
                 <h3 className="text-xl font-bold">برج السفينة</h3>
                 <p className="text-xs text-amber-400">السياحي</p>
